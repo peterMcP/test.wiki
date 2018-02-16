@@ -1,4 +1,4 @@
-Welcome to the test wiki!
+Welcome to the Hello World v1 wiki!
 
 Link to [Intro](Intro)
 
