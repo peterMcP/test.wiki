@@ -1,3 +1,3 @@
 Welcome to the test wiki!
 
-Link to [feature-map](Intro)
+Link to [Intro](Intro)
